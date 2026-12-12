@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – KitchenLab: Recipe R&amp;D Studio</title>
+  <style>
+    :root {
+      --bg: #120E1A;
+      --surface: #1E182B;
+      --border: #2D2340;
+      --text: #FFFFFF;
+      --muted: #B8A9C9;
+      --accent: #FFB703;
+      --teal: #06D6A0;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #FFFBF5;
+        --surface: #FFFFFF;
+        --border: #EFE6DA;
+        --text: #1C1917;
+        --muted: #57534E;
+        --accent: #FF5A36;
+        --teal: #10B981;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 56px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.25; }
+    .meta { margin: 0; font-size: 14px; color: var(--muted); }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 10px; font-size: 18px; color: var(--accent); }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--teal); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="hero">
+      <div class="badge">Privacy Policy</div>
+      <h1>KitchenLab: Recipe R&amp;D Studio</h1>
+      <p class="meta">
+        Developer: Vikas Teli &bull; Package ID: <code>com.vikasteli.kitchenlab</code> &bull;
+        Contact: <a href="mailto:vikas.teli246@gmail.com">vikas.teli246@gmail.com</a>
+      </p>
+      <p class="meta">Effective Date: 2026</p>
+    </div>
+
+    <section>
+      <h2>1. Summary &amp; Offline-First Design</h2>
+      <p>
+        KitchenLab: Recipe R&amp;D Studio is designed as a 100% offline culinary formulation and recipe
+        development app. Your recipe projects, trials, ingredients, preparation steps, sensory ratings,
+        nutrition and costing figures, shelf-life logs, photos, and voice notes are stored exclusively
+        on your Android device.
+      </p>
+      <p>
+        We do <strong>not</strong> require an account, do <strong>not</strong> run backend servers to store
+        your recipes, do <strong>not</strong> display third-party advertisements, and do <strong>not</strong>
+        collect, sell, or share your personal data.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <ul>
+        <li><strong>Recipe &amp; R&amp;D Data:</strong> Stored locally in an on-device SQLite database (Room) and Android DataStore preferences.</li>
+        <li><strong>Photos:</strong> Images you capture or pick for trials and preparation steps are saved inside the app's private local storage directory.</li>
+        <li><strong>Voice Notes:</strong> Audio tasting notes you choose to record are stored locally inside the app's private storage directory.</li>
+        <li><strong>Backups &amp; Exports:</strong> ZIP backups, PDF cards/reports, CSV spreadsheets, and shared recipe text are generated locally on your device only when you explicitly tap Export or Share.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Device Permissions &amp; Why They Are Used</h2>
+      <ul>
+        <li><strong>Camera (Optional):</strong> Requested only when you choose to take a photo of a trial or preparation step. Never accessed in the background.</li>
+        <li><strong>Microphone / Record Audio (Optional):</strong> Requested only when you tap to record a voice tasting note or use voice dictation. Audio stays on your device.</li>
+        <li><strong>Notifications &amp; Vibration (Optional):</strong> Used solely to alert you when a Cook Mode timer finishes or reaches its reference target.</li>
+        <li><strong>Photo &amp; File Selection:</strong> Uses the privacy-preserving Android Photo Picker and Storage Access Framework (SAF) — KitchenLab does not request broad access to your device's media library or external storage.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. In-App Purchases (Google Play Billing)</h2>
+      <p>
+        KitchenLab offers an optional one-time lifetime upgrade (<strong>KitchenLab Pro</strong>,
+        product ID <code>kitchenlab_pro_lifetime</code>) processed exclusively through
+        <strong>Google Play Billing</strong>. All payment and billing information is handled directly by
+        Google under Google's Privacy Policy (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>).
+        The developer does not receive or store your credit card or payment details.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Data Sharing &amp; Third Parties</h2>
+      <p>
+        We do not collect, transmit, or share your recipe data with third parties. When you voluntarily use
+        Android's system Share sheet (for example, to share a PDF, CSV, ZIP backup, or plain-text recipe via
+        email or messaging apps), you control the destination app and recipients.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Data Retention &amp; Deletion</h2>
+      <p>Because all data is stored locally on your device, you have full control at all times:</p>
+      <ul>
+        <li>Delete any project, trial, photo, voice note, or custom ingredient directly inside the app.</li>
+        <li>Use <strong>Settings &rarr; Clear All Local Data</strong> to wipe all local projects, trials, photos, and audio notes (with an option to also clear custom ingredients).</li>
+        <li>Uninstall KitchenLab to permanently remove all app data from your device.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Children's Privacy</h2>
+      <p>
+        KitchenLab does not knowingly collect any personal information from children or any other users.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        If future updates change how data is handled, this Privacy Policy will be updated on this page
+        with a revised effective date.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Contact</h2>
+      <p>
+        If you have questions or requests regarding this Privacy Policy or KitchenLab, please contact
+        Vikas Teli at <a href="mailto:vikas.teli246@gmail.com">vikas.teli246@gmail.com</a>.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
